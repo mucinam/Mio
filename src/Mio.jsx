@@ -43,13 +43,13 @@ const Mio = () => {
             <div className='flex'>
                 <div>
                     <video className='w-[48rem] h-[650px] rounded-lg ' loop muted autoPlay controls>
-                        <source src={Videoo} type='video/mp4' />
+                        <source src="/Video.mp4" type='video/mp4' />
                     </video>
                 </div>
 
                 <div>
                     <video className='w-[48rem] h-[650px] rounded-lg' loop muted autoPlay controls>
-                        <source src={Videoo} type='video/mp4' />
+                        <source src="/Video.mp4" type='video/mp4' />
                     </video>
                 </div>
             </div>
